@@ -3,7 +3,7 @@
  * Plugin Name:       Quotagon Instant Quote
  * Plugin URI:        https://quotagon.com/integrations/wordpress
  * Description:       Instant 3D print quotes from real BambuStudio slicing. Adds the Quotagon quote widget with a shortcode, a block, or on WooCommerce product pages, and puts priced prints into the WooCommerce cart.
- * Version:           1.1.2
+ * Version:           1.1.3
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Quotagon
@@ -30,7 +30,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'QUOTAGON_IQ_VERSION', '1.1.2' );
+define( 'QUOTAGON_IQ_VERSION', '1.1.3' );
 define( 'QUOTAGON_IQ_FILE', __FILE__ );
 define( 'QUOTAGON_IQ_DIR', plugin_dir_path( __FILE__ ) );
 

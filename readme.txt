@@ -4,7 +4,7 @@ Tags: 3d printing, quote, instant quote, woocommerce, bambu lab
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,7 +62,7 @@ Security fixes ship as a new version whose changelog entry starts with "Security
 
 == Installation ==
 
-1. In WordPress, go to Plugins, Add New, Upload Plugin, and choose `quotagon-instant-quote.zip`. Activate the plugin.
+1. In WordPress, go to Plugins, Add New Plugin, search for Quotagon Instant Quote, install and activate it.
 2. In the Quotagon dashboard, open Embed: copy your workshop slug, and add your site's address (for example `https://www.example.com`) under allowed origins. Browsers show the widget only on the addresses listed there.
 3. In WordPress, open Settings, Quotagon, paste the slug and save. Click **Test connection**.
 4. Add the "Quotagon quote" block or the `[quotagon_quote]` shortcode to a page, or turn on the WooCommerce product page option.
@@ -140,6 +140,9 @@ Yes, for workshops on the API, Pro and Business plans. See https://quotagon.com/
 
 == Changelog ==
 
+= 1.1.3 =
+* Fixed: shoppers see the cart texts in the language of your site again, in 16 languages. The plugin brings these translations along (WordPress 6.8 or later).
+
 = 1.1.2 =
 * Fixed: the "Wide width" and "Full width" options of the block now work on the published page.
 
@@ -160,6 +163,9 @@ Yes, for workshops on the API, Pro and Business plans. See https://quotagon.com/
 * First release: shortcode, block, settings with connection test, WooCommerce product page option.
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+Shoppers see the cart texts in the language of your site again, in 16 languages.
 
 = 1.1.2 =
 The wide and full width options of the block now work on the published page.
