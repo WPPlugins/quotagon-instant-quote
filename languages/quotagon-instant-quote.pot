@@ -1,0 +1,520 @@
+# Copyright (C) 2026 Quotagon
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Quotagon Instant Quote 1.1.1\n"
+"Report-Msgid-Bugs-To: https://quotagon.com/contact\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T18:10:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: quotagon-instant-quote\n"
+
+#. Plugin Name of the plugin
+#: quotagon-instant-quote.php
+#: includes/settings.php:141
+#: includes/settings.php:184
+msgid "Quotagon Instant Quote"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: quotagon-instant-quote.php
+msgid "https://quotagon.com/integrations/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: quotagon-instant-quote.php
+msgid "Instant 3D print quotes from real BambuStudio slicing. Adds the Quotagon quote widget with a shortcode, a block, or on WooCommerce product pages, and puts priced prints into the WooCommerce cart."
+msgstr ""
+
+#. Author of the plugin
+#: quotagon-instant-quote.php
+#: includes/settings.php:142
+msgid "Quotagon"
+msgstr ""
+
+#. Author URI of the plugin
+#: quotagon-instant-quote.php
+msgid "https://quotagon.com"
+msgstr ""
+
+#: includes/api.php:64
+msgid "No Quotagon key is saved."
+msgstr ""
+
+#: includes/api.php:185
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: includes/api.php:188
+msgid "Paste a key from the Quotagon dashboard, API keys."
+msgstr ""
+
+#: includes/api.php:192
+msgid "Quotagon has not confirmed the key yet. Click Test connection."
+msgstr ""
+
+#: includes/api.php:195
+msgid "The workshop's Quotagon plan has no store cart. It comes with every paid plan."
+msgstr ""
+
+#: includes/api.php:198
+msgid "The workshop has no file vault yet, so the files of an order would be deleted before you can print them. Create it in the Quotagon dashboard under File vault, then click Test connection."
+msgstr ""
+
+#. translators: 1: slug the key belongs to, 2: slug in the settings.
+#: includes/api.php:203
+#, php-format
+msgid "The key belongs to the workshop \"%1$s\", the widget shows \"%2$s\". Use a key of the same workshop."
+msgstr ""
+
+#. translators: 1: store currency, 2: workshop currency.
+#: includes/api.php:207
+#, php-format
+msgid "This store sells in %1$s, the workshop prices in %2$s. Prices are not converted: use the same currency in both."
+msgstr ""
+
+#: includes/api.php:223
+msgid "This store keeps prices with fewer than 2 decimals, so WooCommerce rounds the workshop's prices and charges a little more or less. Set 2 decimals under WooCommerce, Settings, General."
+msgstr ""
+
+#: includes/api.php:226
+msgid "The saved key is a secret key: it opens the workshop's whole Quotagon inbox. A cart key is enough here. Create one in the Quotagon dashboard, API keys, paste it, then revoke the old one."
+msgstr ""
+
+#. translators: %s: VAT percent.
+#: includes/api.php:244
+#, php-format
+msgid "Taxes are switched off in WooCommerce, so prints go into the cart at their full price including the workshop's %s%% VAT, shown without a tax line."
+msgstr ""
+
+#. translators: 1: store tax percent, 2: workshop VAT percent.
+#: includes/api.php:254
+#, php-format
+msgid "The store's tax rate at its own address is %1$s%%, the workshop's VAT is %2$s%%. Customers pay the workshop's price including VAT, but the store splits it with its own rate. Set the same rate in both."
+msgstr ""
+
+#. translators: 1: store tax percent, 2: workshop VAT percent.
+#: includes/api.php:257
+#, php-format
+msgid "The store's tax rate at its own address is %1$s%%, the workshop's VAT is %2$s%%. The store adds its own rate to the workshop's price before VAT, so the total differs from the widget. Set the same rate in both."
+msgstr ""
+
+#: includes/cart.php:84
+msgid "3D print"
+msgstr ""
+
+#. translators: %s: file name.
+#: includes/cart.php:232
+#, php-format
+msgid "3D print: %s"
+msgstr ""
+
+#: includes/cart.php:314
+msgid "The workshop has to confirm this price first. Please send it as a quote request."
+msgstr ""
+
+#. translators: %d: largest quantity.
+#: includes/cart.php:317
+#, php-format
+msgid "At most %d pieces of one model can be ordered here. Please send a quote request for more."
+msgstr ""
+
+#: includes/cart.php:319
+msgid "That was a lot of changes in a short time. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/cart.php:324
+msgid "This price is no longer available. Please get a new price for your files."
+msgstr ""
+
+#: includes/cart.php:326
+msgid "The price could not be fetched right now. Please try again in a minute."
+msgstr ""
+
+#: includes/cart.php:382
+msgid "This price is in another currency than this shop. Please send it as a quote request."
+msgstr ""
+
+#: includes/cart.php:578
+msgid "The quantity was not changed."
+msgstr ""
+
+#. translators: 1: file name, 2: currency code.
+#: includes/cart.php:599
+#, php-format
+msgid "\"%1$s\" was priced in %2$s and cannot be bought in another currency. Please remove it."
+msgstr ""
+
+#. translators: %s: file name.
+#: includes/cart.php:604
+#, php-format
+msgid "The price of \"%s\" is no longer valid. Please remove it and get a new price."
+msgstr ""
+
+#. translators: 1: file name, 2: reason.
+#: includes/cart.php:615
+#, php-format
+msgid "\"%1$s\": %2$s"
+msgstr ""
+
+#. translators: 1: file name, 2: new price.
+#: includes/cart.php:623
+#, php-format
+msgid "The price of \"%1$s\" had expired and is now %2$s including VAT. Please check your cart and continue."
+msgstr ""
+
+#: includes/cart.php:691
+msgid "Material"
+msgstr ""
+
+#: includes/cart.php:692
+msgid "Colour"
+msgstr ""
+
+#: includes/cart.php:693
+msgid "Quality"
+msgstr ""
+
+#: includes/cart.php:694
+msgid "Delivery speed"
+msgstr ""
+
+#: includes/cart.php:701
+msgid "Size"
+msgstr ""
+
+#: includes/embed.php:129
+msgid "Quotagon: set your workshop slug under Settings, Quotagon, or add slug=\"your-slug\" to the shortcode."
+msgstr ""
+
+#: includes/embed.php:149
+msgid "Instant 3D print quote"
+msgstr ""
+
+#: includes/orders.php:304
+msgid "Quotagon was not told about this order: its prices were made with another kind of API key (test or live) than the one saved now."
+msgstr ""
+
+#. translators: %s: quote numbers.
+#: includes/orders.php:328
+#, php-format
+msgid "The files to print are in the Quotagon inbox: %s."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/orders.php:351
+#, php-format
+msgid "Quotagon could not be told about this order: %s Fix the cause, then choose \"Send to Quotagon again\" under Order actions."
+msgstr ""
+
+#: includes/orders.php:373
+msgid "Send to Quotagon again"
+msgstr ""
+
+#: includes/settings.php:71
+msgid "That is not a Quotagon key for the cart. Create a cart key (cart_live_) in the Quotagon dashboard, API keys. A secret key (sk_live_) works too."
+msgstr ""
+
+#: includes/settings.php:106
+msgid "The workshop slug may only use lowercase letters, digits and hyphens. Copy it from the Quotagon dashboard, Embed."
+msgstr ""
+
+#: includes/settings.php:115
+msgid "The app origin must be an https address without a path, for example https://quotagon.com."
+msgstr ""
+
+#: includes/settings.php:122
+msgid "The language must be a code such as en, sl or de, or empty for the visitor's browser language."
+msgstr ""
+
+#: includes/settings.php:156
+msgid "When you ask for a 3D print price, your files and the details you type into the form go to Quotagon, which calculates the price for us."
+msgstr ""
+
+#: includes/settings.php:158
+msgid "When you order a 3D print in our shop, your name, company, e-mail address, phone number, order note and the state of the order go there too, so that we can print it."
+msgstr ""
+
+#: includes/settings.php:187
+msgid "Show instant 3D print quotes from your Quotagon workshop. Add the widget with the shortcode [quotagon_quote] or the \"Quotagon quote\" block. Quote requests arrive in your Quotagon quote inbox."
+msgstr ""
+
+#: includes/settings.php:193
+#: blocks/quote/editor.js:28
+msgid "Workshop slug"
+msgstr ""
+
+#: includes/settings.php:196
+msgid "In the Quotagon dashboard, open Embed and copy your workshop slug."
+msgstr ""
+
+#: includes/settings.php:200
+msgid "App origin"
+msgstr ""
+
+#: includes/settings.php:203
+msgid "Where the widget is served from. Keep the default unless Quotagon support tells you otherwise."
+msgstr ""
+
+#: includes/settings.php:207
+msgid "Default language"
+msgstr ""
+
+#: includes/settings.php:210
+msgid "A language code such as en, sl or de. Leave empty to follow each visitor's browser language."
+msgstr ""
+
+#: includes/settings.php:215
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/settings.php:220
+msgid "Show on product page"
+msgstr ""
+
+#: includes/settings.php:223
+msgid "Products in category"
+msgstr ""
+
+#: includes/settings.php:231
+msgid "All products"
+msgstr ""
+
+#: includes/settings.php:239
+msgid "Adds the quote widget below the product description, in the Description tab."
+msgstr ""
+
+#: includes/settings.php:249
+#: includes/settings.php:254
+msgid "Test connection"
+msgstr ""
+
+#: includes/settings.php:250
+msgid "Checks the saved slug and key with Quotagon and whether this site may show the widget. Save your changes first."
+msgstr ""
+
+#: includes/settings.php:257
+msgid "Usage"
+msgstr ""
+
+#: includes/settings.php:258
+msgid "uses the settings above."
+msgstr ""
+
+#: includes/settings.php:259
+msgid "overrides them for one page. height reserves space in pixels until the widget has loaded; the widget then sizes itself."
+msgstr ""
+
+#: includes/settings.php:295
+msgid "Save a workshop slug first."
+msgstr ""
+
+#. translators: 1: API address, 2: error message.
+#: includes/settings.php:311
+#, php-format
+msgid "Could not reach Quotagon at %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: workshop slug.
+#: includes/settings.php:322
+#, php-format
+msgid "Quotagon has no active workshop with the slug \"%s\". Check the slug in the dashboard, Embed."
+msgstr ""
+
+#: includes/settings.php:328
+msgid "The workshop was found, but its plan has no widget. See Billing in the Quotagon dashboard."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/settings.php:335
+#, php-format
+msgid "Quotagon gave an unexpected answer (HTTP %d). Try again in a minute."
+msgstr ""
+
+#. translators: 1: workshop name, 2: workshop slug.
+#: includes/settings.php:372
+#, php-format
+msgid "Connected to \"%1$s\" (%2$s)."
+msgstr ""
+
+#. translators: %s: workshop slug.
+#: includes/settings.php:376
+#, php-format
+msgid "The workshop \"%s\" exists and has the widget. Its name could not be read; finish its setup in the Quotagon dashboard."
+msgstr ""
+
+#: includes/settings.php:381
+msgid "This site does not use https. Browsers show the widget only on https sites listed under Embed, allowed origins."
+msgstr ""
+
+#. translators: %s: this site's address, for example https://www.example.com.
+#: includes/settings.php:385
+#, php-format
+msgid "Add %s in the Quotagon dashboard under Embed, allowed origins. Until then browsers refuse to show the widget on this site."
+msgstr ""
+
+#. translators: %s: this site's address.
+#: includes/settings.php:388
+#, php-format
+msgid "%s is an allowed origin: the widget can show here."
+msgstr ""
+
+#: includes/settings.php:402
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/settings.php:453
+msgid "Quotagon does not accept the key. Create a new cart key in the Quotagon dashboard, API keys."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/settings.php:456
+#, php-format
+msgid "The key could not be checked: %s"
+msgstr ""
+
+#: includes/settings.php:470
+msgid "Add to cart is ready in test mode: only shop managers see the button."
+msgstr ""
+
+#: includes/settings.php:471
+msgid "Add to cart is ready."
+msgstr ""
+
+#: includes/settings.php:486
+msgid "Quote requests only"
+msgstr ""
+
+#: includes/settings.php:487
+msgid "Add to cart, with a quote request below it"
+msgstr ""
+
+#: includes/settings.php:488
+msgid "Add to cart only"
+msgstr ""
+
+#: includes/settings.php:499
+msgid "Cart"
+msgstr ""
+
+#: includes/settings.php:502
+msgid "What the widget offers"
+msgstr ""
+
+#: includes/settings.php:507
+msgid "Let coupons of this store lower the price of 3D prints"
+msgstr ""
+
+#: includes/settings.php:509
+msgid "Add to cart is not shown yet:"
+msgstr ""
+
+#: includes/settings.php:511
+msgid "A priced print goes into the WooCommerce cart with its material, colour, quality and size; your checkout, shipping, tax and payment do the rest. A price your workshop has to confirm first always becomes a quote request. Orders show up in your Quotagon inbox with the files to print."
+msgstr ""
+
+#: includes/settings.php:514
+msgid "Edit the hidden product \"3D print\""
+msgstr ""
+
+#: includes/settings.php:515
+msgid "its tax class, shipping class and picture apply to every print."
+msgstr ""
+
+#: includes/settings.php:521
+msgid "Cart key"
+msgstr ""
+
+#: includes/settings.php:524
+msgid "Set as QUOTAGON_IQ_SECRET_KEY in wp-config.php."
+msgstr ""
+
+#: includes/settings.php:526
+msgid "Saved. Paste a new key to replace it."
+msgstr ""
+
+#: includes/settings.php:528
+msgid "Remove the saved key"
+msgstr ""
+
+#: includes/settings.php:531
+msgid "Needed for the cart only. Create a cart key in the Quotagon dashboard, API keys: it prices carts and reports orders, and reads nothing. It stays on this server: with it the server fetches each price, so a visitor cannot change one. With a test key (cart_test_) only shop managers see the button."
+msgstr ""
+
+#: includes/woocommerce.php:61
+msgid "Instant quote"
+msgstr ""
+
+#: quotagon-instant-quote.php:83
+msgid "Settings"
+msgstr ""
+
+#: blocks/quote/editor.js:16
+msgid "Workshop:"
+msgstr ""
+
+#: blocks/quote/editor.js:17
+msgid "Workshop: from Settings, Quotagon"
+msgstr ""
+
+#: blocks/quote/editor.js:26
+msgid "Widget"
+msgstr ""
+
+#: blocks/quote/editor.js:29
+msgid "Empty: the slug from Settings, Quotagon."
+msgstr ""
+
+#: blocks/quote/editor.js:34
+msgid "Language"
+msgstr ""
+
+#: blocks/quote/editor.js:35
+msgid "A code such as en, sl or de. Empty: the default from the settings."
+msgstr ""
+
+#: blocks/quote/editor.js:40
+msgid "Reserved height (px)"
+msgstr ""
+
+#: blocks/quote/editor.js:41
+msgid "Space kept free until the widget loads; it then sizes itself. 0 for none."
+msgstr ""
+
+#: blocks/quote/editor.js:54
+msgid "Quotagon quote"
+msgstr ""
+
+#: blocks/quote/editor.js:55
+msgid "The instant quote widget shows here on the published page."
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block title"
+msgid "Quotagon quote"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block description"
+msgid "Instant 3D print quote widget from your Quotagon workshop."
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block keyword"
+msgid "3d print"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr ""
+
+#: blocks/quote/block.json
+msgctxt "block keyword"
+msgid "quotagon"
+msgstr ""

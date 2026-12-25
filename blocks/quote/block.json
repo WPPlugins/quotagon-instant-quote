@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "quotagon/quote",
+	"version": "1.1.1",
+	"title": "Quotagon quote",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Instant 3D print quote widget from your Quotagon workshop.",
+	"keywords": [ "3d print", "quote", "quotagon" ],
+	"textdomain": "quotagon-instant-quote",
+	"attributes": {
+		"slug": { "type": "string", "default": "" },
+		"lang": { "type": "string", "default": "" },
+		"height": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./editor.js"
+}
