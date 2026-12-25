@@ -25,18 +25,19 @@ function quotagon_iq_register_block() {
 }
 
 /**
- * Block render callback.
+ * Block render callback. The wrapper carries the chosen width (wide or full).
  *
  * @param array $attributes Block attributes (slug, lang, height).
  * @return string
  */
 function quotagon_iq_render_block( $attributes ) {
 	$attributes = is_array( $attributes ) ? $attributes : array();
-	return quotagon_iq_render_embed(
+	$embed      = quotagon_iq_render_embed(
 		array(
 			'slug'   => isset( $attributes['slug'] ) ? $attributes['slug'] : '',
 			'lang'   => isset( $attributes['lang'] ) ? $attributes['lang'] : '',
 			'height' => isset( $attributes['height'] ) ? $attributes['height'] : 0,
 		)
 	);
+	return '' === $embed ? '' : '<div ' . get_block_wrapper_attributes() . '>' . $embed . '</div>';
 }

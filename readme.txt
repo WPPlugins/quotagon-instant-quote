@@ -4,7 +4,7 @@ Tags: 3d printing, quote, instant quote, woocommerce, bambu lab
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -140,6 +140,9 @@ Yes, for workshops on the API, Pro and Business plans. See https://quotagon.com/
 
 == Changelog ==
 
+= 1.1.2 =
+* Fixed: the "Wide width" and "Full width" options of the block now work on the published page.
+
 = 1.1.1 =
 * Security: the limit on price requests counts by the address that really called. A made-up X-Forwarded-For header no longer opens a new counter, and nothing is written once the limit is reached.
 * New: the filter `quotagon_iq_visitor_address` for sites behind a proxy.
@@ -157,6 +160,9 @@ Yes, for workshops on the API, Pro and Business plans. See https://quotagon.com/
 * First release: shortcode, block, settings with connection test, WooCommerce product page option.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+The wide and full width options of the block now work on the published page.
 
 = 1.1.1 =
 Security: the limit on price requests can no longer be avoided with a made-up address. Please update now.
